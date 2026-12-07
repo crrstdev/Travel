@@ -1,0 +1,6 @@
+{
+  "name": "Malang Explore",
+  "description": "Platform informasi destinasi wisata Kota Malang dan sekitarnya serta layanan rental mobil terpercaya dengan pemesanan cepat via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
